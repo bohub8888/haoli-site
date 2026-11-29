@@ -1,10 +1,10 @@
 {
-  "version": "1.75",
-  "versionCode": 75,
-  "size": 1748383,
-  "sha256": "c6f5e72c52e8c627b963dec05e5f5f2d927f034f0a715f22940ecb9235017dd1",
-  "url": "https://oyster111.top/download/haoli-1.75.apk",
-  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-1.75.apk",
+  "version": "1.76",
+  "versionCode": 76,
+  "size": 1747431,
+  "sha256": "9a043f6c57641c5fbed286bc768f81b916a928f750b3142a92cc3ce565634ba2",
+  "url": "https://oyster111.top/download/haoli-1.76.apk",
+  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-1.76.apk",
   "pgyer": "https://www.pgyer.com/haoli-android",
-  "notes": "当天多条节日的展示排序调整为：中国 → 美国 → 国际 → 其他国家（小组件、网站、产品页同步）；修复广交会（春季）流水卡长名显示。"
+  "notes": "小组件换用三星天气蓝深浅配色：浅色 B 档、深色取天气卡实测色；2×2 统一同款蓝；潮汐底纹对比增强；所有文字统一纯白与品牌黄两色。"
 }
