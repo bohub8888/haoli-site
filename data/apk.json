@@ -1,10 +1,10 @@
 {
-  "version": "1.76",
-  "versionCode": 76,
-  "size": 1747431,
-  "sha256": "9a043f6c57641c5fbed286bc768f81b916a928f750b3142a92cc3ce565634ba2",
-  "url": "https://oyster111.top/download/haoli-1.76.apk",
-  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-1.76.apk",
+  "version": "2.0.0",
+  "versionCode": 77,
+  "size": 928081,
+  "sha256": "eca77026367962dd6c724c977cafdf72f881ca0a01b91e1e73f146796c25b460",
+  "url": "https://oyster111.top/download/haoli-2.0.0.apk",
+  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-2.0.0.apk",
   "pgyer": "https://www.pgyer.com/haoli-android",
-  "notes": "小组件换用三星天气蓝深浅配色：浅色 B 档、深色取天气卡实测色；2×2 统一同款蓝；潮汐底纹对比增强；所有文字统一纯白与品牌黄两色。"
+  "notes": "v2.0 全盘改版：Material Design 3 新视觉——标准卡、流水卡、2×2、2×1 全部重做；字号沿用旧版；安装包瘦身至约 0.9MB。"
 }
