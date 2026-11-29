@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "versionCode": 77,
-  "size": 928081,
-  "sha256": "eca77026367962dd6c724c977cafdf72f881ca0a01b91e1e73f146796c25b460",
-  "url": "https://oyster111.top/download/haoli-2.0.0.apk",
-  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-2.0.0.apk",
+  "version": "2.0.1",
+  "versionCode": 78,
+  "size": 947709,
+  "sha256": "82622fcbb6c4d133ae479bbc6c8b2fb84a282e9d7ce3d864c0ddb9395d419f95",
+  "url": "https://oyster111.top/download/haoli-2.0.1.apk",
+  "mirror": "https://cdn.jsdelivr.net/gh/bohub8888/haoli-site@main/download/haoli-2.0.1.apk",
   "pgyer": "https://www.pgyer.com/haoli-android",
-  "notes": "v2.0 全盘改版：Material Design 3 新视觉——标准卡、流水卡、2×2、2×1 全部重做；字号沿用旧版；安装包瘦身至约 0.9MB。"
+  "notes": "v2.0.1：产品页修复——状态栏时间日期可见、更多国家分区改浅灰、顶部品牌行（logo+蚝历居中）、小组件文字色收敛。"
 }
